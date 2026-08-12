@@ -1,0 +1,2688 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Marina Alves Beauty — maquiagem profissional para noivas, eventos e momentos especiais."
+  >
+
+  <title>Marina Alves Beauty | Maquiagem</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <style>
+
+    :root {
+      --brown: #342723;
+      --brown-2: #594741;
+      --ivory: #f7f2ea;
+      --cream: #fffdf9;
+      --champagne: #d4bd9b;
+      --champagne-light: #eadcc5;
+      --rose: #eadbd6;
+      --white: #ffffff;
+
+      --serif: "Cormorant Garamond", serif;
+      --sans: "Montserrat", sans-serif;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--brown);
+      font-family: var(--sans);
+      overflow-x: hidden;
+    }
+
+    body.menu-open {
+      overflow: hidden;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+    }
+
+    button,
+    input,
+    textarea {
+      font: inherit;
+    }
+
+    button {
+      border: 0;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ::selection {
+      background: var(--champagne);
+      color: var(--brown);
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 48px));
+      margin: auto;
+    }
+
+
+    /* HEADER */
+
+    header {
+      position: fixed;
+      z-index: 1000;
+      top: 0;
+      width: 100%;
+      color: white;
+      transition: .4s ease;
+    }
+
+    header.scrolled {
+      background: rgba(52,39,35,.94);
+      backdrop-filter: blur(18px);
+    }
+
+    .navbar {
+      height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo {
+      font-family: var(--serif);
+      font-size: 31px;
+      letter-spacing: .04em;
+      line-height: 1;
+    }
+
+    .logo small {
+      display: block;
+      margin-top: 5px;
+      font-family: var(--sans);
+      font-size: 7px;
+      letter-spacing: .35em;
+      text-transform: uppercase;
+      opacity: .7;
+    }
+
+    .logo span {
+      color: var(--champagne);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+
+    .nav-links a {
+      position: relative;
+      opacity: .86;
+      transition: .25s;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -7px;
+      width: 0;
+      height: 1px;
+      background: var(--champagne);
+      transition: .3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--champagne);
+      opacity: 1;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .nav-button {
+      padding: 13px 20px;
+      border: 1px solid rgba(255,255,255,.5);
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .13em;
+      transition: .3s;
+    }
+
+    .nav-button:hover {
+      background: white;
+      color: var(--brown);
+    }
+
+    .mobile-toggle {
+      display: none;
+      color: white;
+      background: transparent;
+      font-size: 27px;
+      cursor: pointer;
+    }
+
+
+    /* HERO */
+
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--brown);
+      color: white;
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0;
+    }
+
+    .hero-image img {
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      transform: scale(1.03);
+      animation: heroZoom 12s ease-out forwards;
+    }
+
+    @keyframes heroZoom {
+      from {
+        transform: scale(1.08);
+      }
+
+      to {
+        transform: scale(1.03);
+      }
+    }
+
+    .hero-image::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(
+          90deg,
+          rgba(39,28,25,.9) 0%,
+          rgba(39,28,25,.65) 38%,
+          rgba(39,28,25,.14) 100%
+        );
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      padding-top: 80px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 25px;
+      color: var(--champagne);
+      font-size: 9px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .25em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 30px;
+      height: 1px;
+      background: var(--champagne);
+    }
+
+    .hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(65px, 8.3vw, 112px);
+      font-weight: 400;
+      line-height: .82;
+      letter-spacing: -.04em;
+    }
+
+    .hero h1 em {
+      display: block;
+      color: var(--champagne);
+      font-style: italic;
+      margin-left: 55px;
+    }
+
+    .hero-text {
+      max-width: 500px;
+      margin-top: 34px;
+      color: rgba(255,255,255,.78);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 17px;
+      margin-top: 35px;
+    }
+
+    .button {
+      min-height: 52px;
+      padding: 0 25px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: 9px;
+      font-weight: 600;
+      transition: .3s;
+    }
+
+    .button-primary {
+      background: var(--champagne);
+      color: var(--brown);
+    }
+
+    .button-primary:hover {
+      background: white;
+      transform: translateY(-3px);
+    }
+
+    .button-outline {
+      border: 1px solid rgba(255,255,255,.5);
+      color: white;
+    }
+
+    .button-outline:hover {
+      background: white;
+      color: var(--brown);
+    }
+
+    .hero-bottom {
+      position: absolute;
+      bottom: 32px;
+      left: 0;
+      right: 0;
+      z-index: 3;
+    }
+
+    .hero-bottom-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .scroll {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 8px;
+      letter-spacing: .2em;
+      text-transform: uppercase;
+      opacity: .7;
+    }
+
+    .scroll-line {
+      width: 40px;
+      height: 1px;
+      background: rgba(255,255,255,.5);
+    }
+
+    .hero-location {
+      font-size: 8px;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+      opacity: .65;
+    }
+
+
+    /* INTRO */
+
+    .intro {
+      padding: 130px 0;
+      background: var(--ivory);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: .7fr 1.3fr;
+      gap: 100px;
+    }
+
+    .section-label {
+      color: var(--brown-2);
+      font-size: 9px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .2em;
+    }
+
+    .intro h2 {
+      max-width: 850px;
+      font-family: var(--serif);
+      font-size: clamp(50px, 6.4vw, 78px);
+      font-weight: 400;
+      line-height: .91;
+      letter-spacing: -.025em;
+    }
+
+    .intro h2 em {
+      color: var(--brown-2);
+      font-style: italic;
+    }
+
+    .intro-copy {
+      max-width: 600px;
+      margin-top: 30px;
+      color: #71615b;
+      font-size: 13px;
+      line-height: 1.95;
+    }
+
+    .signature {
+      margin-top: 35px;
+      font-family: var(--serif);
+      font-size: 29px;
+      font-style: italic;
+    }
+
+
+    /* STATS */
+
+    .stats {
+      background: var(--brown);
+      color: white;
+      padding: 32px 0;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      text-align: center;
+    }
+
+    .stat {
+      padding: 12px;
+      border-right: 1px solid rgba(255,255,255,.12);
+    }
+
+    .stat:last-child {
+      border-right: 0;
+    }
+
+    .stat-number {
+      font-family: var(--serif);
+      font-size: 35px;
+      color: var(--champagne);
+    }
+
+    .stat-label {
+      margin-top: 4px;
+      font-size: 8px;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+      opacity: .6;
+    }
+
+
+    /* PORTFOLIO */
+
+    .portfolio {
+      padding: 125px 0;
+      background: var(--cream);
+    }
+
+    .portfolio-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: end;
+      gap: 50px;
+      margin-bottom: 50px;
+    }
+
+    .portfolio-head h2 {
+      margin-top: 13px;
+      font-family: var(--serif);
+      font-size: clamp(52px, 6.5vw, 80px);
+      font-weight: 400;
+      line-height: .88;
+    }
+
+    .portfolio-description {
+      max-width: 360px;
+      color: #75665f;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr .9fr;
+      grid-template-rows: 300px 300px;
+      gap: 14px;
+    }
+
+    .portfolio-item {
+      position: relative;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .portfolio-item:first-child {
+      grid-row: 1 / 3;
+    }
+
+    .portfolio-item img {
+      height: 100%;
+      object-fit: cover;
+      transition: transform .8s cubic-bezier(.2,.8,.2,1);
+    }
+
+    .portfolio-item:hover img {
+      transform: scale(1.07);
+    }
+
+    .portfolio-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: end;
+      padding: 25px;
+      background: linear-gradient(
+        transparent 50%,
+        rgba(39,28,25,.7)
+      );
+      color: white;
+      opacity: 0;
+      transition: .4s;
+    }
+
+    .portfolio-item:hover .portfolio-overlay {
+      opacity: 1;
+    }
+
+    .portfolio-overlay span {
+      font-family: var(--serif);
+      font-size: 25px;
+    }
+
+
+    /* DIFFERENTIAL */
+
+    .experience {
+      padding: 125px 0;
+      background: var(--rose);
+    }
+
+    .experience-head {
+      max-width: 750px;
+      margin-bottom: 65px;
+    }
+
+    .experience-head h2 {
+      margin-top: 15px;
+      font-family: var(--serif);
+      font-size: clamp(52px, 6vw, 75px);
+      font-weight: 400;
+      line-height: .9;
+    }
+
+    .experience-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+
+    .experience-card {
+      position: relative;
+      padding: 40px 35px;
+      min-height: 300px;
+      background: rgba(255,253,249,.78);
+      transition: .4s;
+    }
+
+    .experience-card:hover {
+      transform: translateY(-8px);
+      background: var(--cream);
+      box-shadow: 0 20px 50px rgba(52,39,35,.08);
+    }
+
+    .experience-icon {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--champagne);
+      border-radius: 50%;
+      color: var(--brown);
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+
+    .experience-card h3 {
+      margin: 28px 0 13px;
+      font-family: var(--serif);
+      font-size: 30px;
+      font-weight: 500;
+    }
+
+    .experience-card p {
+      color: #766761;
+      font-size: 12px;
+      line-height: 1.85;
+    }
+
+
+    /* SERVICES */
+
+    .services {
+      padding: 125px 0;
+      background: var(--brown);
+      color: white;
+    }
+
+    .services-head {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 60px;
+    }
+
+    .services-head .section-label {
+      color: var(--champagne);
+    }
+
+    .services-head h2 {
+      margin-top: 14px;
+      font-family: var(--serif);
+      font-size: clamp(52px, 6vw, 76px);
+      font-weight: 400;
+      line-height: .9;
+    }
+
+    .services-head p {
+      margin-top: 20px;
+      color: rgba(255,255,255,.62);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .service-list {
+      border-top: 1px solid rgba(255,255,255,.15);
+    }
+
+    .service {
+      display: grid;
+      grid-template-columns: 60px 1fr auto 30px;
+      align-items: center;
+      gap: 20px;
+      padding: 28px 5px;
+      border-bottom: 1px solid rgba(255,255,255,.15);
+      cursor: pointer;
+      transition: .3s;
+    }
+
+    .service:hover {
+      padding-left: 15px;
+      background: rgba(255,255,255,.025);
+    }
+
+    .service-number {
+      color: var(--champagne);
+      font-size: 9px;
+      letter-spacing: .1em;
+    }
+
+    .service-name {
+      font-family: var(--serif);
+      font-size: 31px;
+    }
+
+    .service-price {
+      color: var(--champagne);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .service-arrow {
+      font-size: 19px;
+      transition: .3s;
+    }
+
+    .service:hover .service-arrow {
+      transform: translateX(5px);
+    }
+
+
+    /* TESTIMONIALS */
+
+    .testimonials {
+      padding: 125px 0;
+      background: var(--ivory);
+    }
+
+    .testimonial-head {
+      text-align: center;
+      margin-bottom: 55px;
+    }
+
+    .testimonial-head h2 {
+      margin-top: 13px;
+      font-family: var(--serif);
+      font-size: clamp(52px, 6vw, 75px);
+      font-weight: 400;
+    }
+
+    .testimonial-slider {
+      position: relative;
+      max-width: 920px;
+      margin: auto;
+      overflow: hidden;
+      touch-action: pan-y;
+      user-select: none;
+    }
+
+    .testimonial-track {
+      display: flex;
+      will-change: transform;
+      transition:
+        transform .75s cubic-bezier(.22,.61,.36,1);
+    }
+
+    .testimonial {
+      min-width: 100%;
+      padding: 20px 70px 30px;
+      text-align: center;
+    }
+
+    .quote-mark {
+      color: var(--champagne);
+      font-family: var(--serif);
+      font-size: 70px;
+      line-height: .5;
+    }
+
+    .quote {
+      margin-top: 28px;
+      font-family: var(--serif);
+      font-size: clamp(27px, 4vw, 39px);
+      line-height: 1.1;
+      font-style: italic;
+    }
+
+    .client {
+      margin-top: 27px;
+      color: #75665f;
+      font-size: 9px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+    }
+
+    /* CONTROLES DOS DEPOIMENTOS */
+
+    .testimonial-navigation {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 22px;
+      margin-top: 18px;
+    }
+
+    .testimonial-arrow {
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border: 1px solid #d8ccc3;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--brown);
+      cursor: pointer;
+      transition:
+        background .3s,
+        color .3s,
+        transform .3s,
+        border-color .3s;
+    }
+
+    .testimonial-arrow:hover {
+      background: var(--brown);
+      border-color: var(--brown);
+      color: white;
+      transform: scale(1.06);
+    }
+
+    .testimonial-arrow:active {
+      transform: scale(.94);
+    }
+
+    .slider-controls {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .slider-dot {
+      width: 7px;
+      height: 7px;
+      padding: 0;
+      border-radius: 50%;
+      background: #d5c9c1;
+      cursor: pointer;
+      transition:
+        transform .35s ease,
+        background .35s ease,
+        width .35s ease;
+    }
+
+    .slider-dot.active {
+      width: 22px;
+      border-radius: 20px;
+      background: var(--brown);
+    }
+
+    .testimonial-progress {
+      width: 150px;
+      height: 1px;
+      margin: 27px auto 0;
+      background: #ded4cd;
+      overflow: hidden;
+    }
+
+    .testimonial-progress-bar {
+      width: 0%;
+      height: 100%;
+      background: var(--brown);
+      transition: width .15s linear;
+    }
+
+
+    /* ABOUT */
+
+    .about {
+      padding: 125px 0;
+      background: var(--cream);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: .85fr 1.15fr;
+      align-items: center;
+      gap: 90px;
+    }
+
+    .about-image {
+      height: 600px;
+      overflow: hidden;
+    }
+
+    .about-image img {
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .about-content h2 {
+      margin-top: 15px;
+      font-family: var(--serif);
+      font-size: clamp(52px, 6vw, 78px);
+      font-weight: 400;
+      line-height: .88;
+    }
+
+    .about-content h2 em {
+      color: var(--brown-2);
+      font-style: italic;
+    }
+
+    .about-content p {
+      max-width: 570px;
+      margin-top: 25px;
+      color: #75665f;
+      font-size: 13px;
+      line-height: 1.95;
+    }
+
+    .about-details {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .about-detail {
+      padding-right: 25px;
+      border-right: 1px solid #d9cec6;
+    }
+
+    .about-detail:last-child {
+      border: 0;
+    }
+
+    .about-detail strong {
+      display: block;
+      font-family: var(--serif);
+      font-size: 25px;
+    }
+
+    .about-detail span {
+      display: block;
+      margin-top: 3px;
+      color: #82746d;
+      font-size: 8px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+
+
+    /* CTA */
+
+    .final {
+      position: relative;
+      padding: 140px 0;
+      background: var(--rose);
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .final::before {
+      content: "BEAUTY";
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      color: rgba(255,255,255,.35);
+      font-family: var(--serif);
+      font-size: 19vw;
+      white-space: nowrap;
+      pointer-events: none;
+    }
+
+    .final-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .final h2 {
+      max-width: 800px;
+      margin: 15px auto 25px;
+      font-family: var(--serif);
+      font-size: clamp(56px, 7vw, 90px);
+      font-weight: 400;
+      line-height: .87;
+    }
+
+    .final p {
+      max-width: 520px;
+      margin: auto auto 32px;
+      color: #75665f;
+      font-size: 12px;
+      line-height: 1.9;
+    }
+
+
+    /* FOOTER */
+
+    footer {
+      padding: 40px 0;
+      background: var(--brown);
+      color: white;
+    }
+
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .footer-logo {
+      font-family: var(--serif);
+      font-size: 28px;
+    }
+
+    .footer-copy {
+      color: rgba(255,255,255,.45);
+      font-size: 9px;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 20px;
+      color: var(--champagne);
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+    }
+
+
+    /* WHATSAPP */
+
+    .whatsapp {
+      position: fixed;
+      z-index: 3000;
+      right: 22px;
+      bottom: 22px;
+      width: 57px;
+      height: 57px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #4b8060;
+      color: white;
+      box-shadow: 0 12px 30px rgba(0,0,0,.2);
+      transition: .3s;
+    }
+
+    .whatsapp:hover {
+      transform: translateY(-5px) scale(1.04);
+    }
+
+    .whatsapp svg {
+      width: 24px;
+      fill: currentColor;
+    }
+
+
+    /* MOBILE MENU */
+
+    .mobile-menu {
+      position: fixed;
+      z-index: 999;
+      inset: 0;
+      background: var(--brown);
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: .4s;
+    }
+
+    .mobile-menu.open {
+      opacity: 1;
+      visibility: visible;
+    }
+
+    .mobile-menu nav {
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+      gap: 22px;
+    }
+
+    .mobile-menu a {
+      font-family: var(--serif);
+      font-size: 40px;
+      transition: .2s;
+    }
+
+    .mobile-menu a:hover {
+      color: var(--champagne);
+    }
+
+
+    /* REVEAL */
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(30px);
+      transition:
+        opacity .8s ease,
+        transform .8s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+
+    /* RESPONSIVE */
+
+    @media (max-width: 900px) {
+
+      .nav-links,
+      .nav-button {
+        display: none;
+      }
+
+      .mobile-toggle {
+        display: block;
+      }
+
+      .intro-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 45px;
+      }
+
+      .experience-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .experience-card {
+        min-height: auto;
+      }
+
+      .portfolio-head {
+        display: block;
+      }
+
+      .portfolio-description {
+        margin-top: 25px;
+      }
+
+      .about-image {
+        height: 520px;
+      }
+
+    }
+
+
+    @media (max-width: 600px) {
+
+      .container {
+        width: calc(100% - 28px);
+      }
+
+      .hero {
+        min-height: 780px;
+      }
+
+      .hero-image img {
+        object-position: 62% center;
+      }
+
+      .hero-image::after {
+        background:
+          linear-gradient(
+            180deg,
+            rgba(39,28,25,.25),
+            rgba(39,28,25,.9)
+          );
+      }
+
+      .hero h1 {
+        font-size: 60px;
+      }
+
+      .hero h1 em {
+        margin-left: 25px;
+      }
+
+      .hero-actions {
+        display: grid;
+        grid-template-columns: 1fr;
+      }
+
+      .button {
+        width: 100%;
+      }
+
+      .hero-bottom {
+        bottom: 20px;
+      }
+
+      .hero-location {
+        display: none;
+      }
+
+      .intro,
+      .portfolio,
+      .experience,
+      .services,
+      .testimonials,
+      .about,
+      .final {
+        padding: 85px 0;
+      }
+
+      .intro h2,
+      .portfolio-head h2,
+      .experience-head h2,
+      .services-head h2,
+      .testimonial-head h2,
+      .about-content h2,
+      .final h2 {
+        font-size: 49px;
+      }
+
+      .stats-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stat {
+        border-right: 0;
+        border-bottom: 1px solid rgba(255,255,255,.1);
+        padding: 15px;
+      }
+
+      .stat:last-child {
+        border-bottom: 0;
+      }
+
+      .portfolio-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 300px 210px 280px;
+      }
+
+      .portfolio-item:first-child {
+        grid-column: 1 / 3;
+        grid-row: 1;
+      }
+
+      .portfolio-item:nth-child(2) {
+        grid-column: 1;
+        grid-row: 2;
+      }
+
+      .portfolio-item:nth-child(3) {
+        grid-column: 2;
+        grid-row: 2;
+      }
+
+      .portfolio-item:nth-child(4) {
+        grid-column: 1 / 3;
+        grid-row: 3;
+      }
+
+      .portfolio-overlay {
+        opacity: 1;
+      }
+
+      .service {
+        grid-template-columns: 30px 1fr 20px;
+      }
+
+      .service-price {
+        display: none;
+      }
+
+      .service-name {
+        font-size: 27px;
+      }
+
+      .testimonial {
+        padding: 15px 12px 25px;
+      }
+
+      .testimonial-navigation {
+        gap: 17px;
+      }
+
+      .testimonial-arrow {
+        width: 38px;
+        height: 38px;
+      }
+
+      .testimonial-progress {
+        width: 120px;
+      }
+
+      .about-image {
+        height: 430px;
+      }
+
+      .footer-grid {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .final::before {
+        font-size: 30vw;
+      }
+
+      .whatsapp {
+        width: 53px;
+        height: 53px;
+        right: 15px;
+        bottom: 15px;
+      }
+
+    }
+
+  </style>
+</head>
+
+
+<body>
+
+
+  <!-- HEADER -->
+
+  <header id="header">
+
+    <div class="container navbar">
+
+      <a href="#" class="logo">
+        Marina<span>.</span>
+        <small>Beauty Artist</small>
+      </a>
+
+      <nav class="nav-links">
+
+        <a href="#trabalho">Portfólio</a>
+        <a href="#experiencia">Experiência</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#depoimentos">Clientes</a>
+        <a href="#sobre">Sobre</a>
+
+      </nav>
+
+      <a
+        href="https://wa.me/5500000000000?text=Olá%2C%20Marina!%20Gostaria%20de%20consultar%20sua%20disponibilidade."
+        class="nav-button"
+      >
+        Agendar
+      </a>
+
+      <button
+        class="mobile-toggle"
+        id="mobileToggle"
+        aria-label="Abrir menu"
+      >
+        ☰
+      </button>
+
+    </div>
+
+  </header>
+
+
+  <!-- MOBILE MENU -->
+
+  <div class="mobile-menu" id="mobileMenu">
+
+    <nav>
+
+      <a href="#trabalho">Portfólio</a>
+      <a href="#experiencia">Experiência</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#depoimentos">Clientes</a>
+      <a href="#sobre">Sobre</a>
+
+      <a
+        href="https://wa.me/5500000000000"
+        style="color: var(--champagne);"
+      >
+        Agendar horário
+      </a>
+
+    </nav>
+
+  </div>
+
+
+  <!-- HERO -->
+
+  <section class="hero">
+
+    <div class="hero-image">
+
+      <img
+        src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=2000&q=90"
+        alt="Maquiagem sofisticada"
+      >
+
+    </div>
+
+    <div class="container">
+
+      <div class="hero-content reveal">
+
+        <div class="eyebrow">
+          Maquiagem profissional
+        </div>
+
+        <h1>
+          Sua beleza,
+          <em>no seu melhor momento.</em>
+        </h1>
+
+        <p class="hero-text">
+          Maquiagem pensada para valorizar seus traços,
+          respeitar seu estilo e acompanhar momentos
+          que merecem ser lembrados para sempre.
+        </p>
+
+        <div class="hero-actions">
+
+          <a
+            class="button button-primary"
+            href="https://wa.me/5500000000000?text=Olá%2C%20Marina!%20Gostaria%20de%20agendar%20uma%20maquiagem."
+          >
+            Quero agendar
+          </a>
+
+          <a
+            class="button button-outline"
+            href="#trabalho"
+          >
+            Ver portfólio
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="hero-bottom">
+
+      <div class="container hero-bottom-inner">
+
+        <div class="scroll">
+          <span class="scroll-line"></span>
+          Descubra
+        </div>
+
+        <div class="hero-location">
+          João Pessoa · Paraíba
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- INTRO -->
+
+  <section class="intro">
+
+    <div class="container intro-grid reveal">
+
+      <div>
+
+        <div class="section-label">
+          A experiência
+        </div>
+
+      </div>
+
+      <div>
+
+        <h2>
+          Você não precisa parecer outra pessoa.
+          <em>Precisa se reconhecer no espelho.</em>
+        </h2>
+
+        <p class="intro-copy">
+          Acredito que uma boa maquiagem não deve esconder
+          quem você é. Ela deve destacar aquilo que já existe
+          de mais bonito em você.
+
+          <br><br>
+
+          Por isso, cada produção começa com uma conversa.
+          Entendo a ocasião, suas preferências e o resultado
+          que você deseja para criar uma maquiagem elegante,
+          confortável e feita para durar.
+        </p>
+
+        <div class="signature">
+          Marina Alves
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- STATS -->
+
+  <section class="stats">
+
+    <div class="container stats-grid">
+
+      <div class="stat">
+
+        <div class="stat-number counter" data-target="6">
+          0
+        </div>
+
+        <div class="stat-label">
+          anos de experiência
+        </div>
+
+      </div>
+
+      <div class="stat">
+
+        <div class="stat-number counter" data-target="850">
+          0
+        </div>
+
+        <div class="stat-label">
+          produções realizadas
+        </div>
+
+      </div>
+
+      <div class="stat">
+
+        <div class="stat-number counter" data-target="98">
+          0
+        </div>
+
+        <div class="stat-label">
+          clientes satisfeitas
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- PORTFÓLIO -->
+
+  <section class="portfolio" id="trabalho">
+
+    <div class="container">
+
+      <div class="portfolio-head reveal">
+
+        <div>
+
+          <div class="section-label">
+            Conheça meu trabalho
+          </div>
+
+          <h2>
+            Beleza nos<br>
+            mínimos detalhes.
+          </h2>
+
+        </div>
+
+        <p class="portfolio-description">
+          Do acabamento natural à produção mais sofisticada,
+          cada maquiagem é construída pensando no rosto,
+          na ocasião e na personalidade de quem está na
+          minha cadeira.
+        </p>
+
+      </div>
+
+
+      <div class="portfolio-grid reveal">
+
+        <div class="portfolio-item">
+
+          <img
+            src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1100&q=90"
+            alt="Maquiagem profissional"
+          >
+
+          <div class="portfolio-overlay">
+            <span>Produção para noiva</span>
+          </div>
+
+        </div>
+
+
+        <div class="portfolio-item">
+
+          <img
+            src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=90"
+            alt="Produtos de maquiagem"
+            loading="lazy"
+          >
+
+          <div class="portfolio-overlay">
+            <span>Beauty details</span>
+          </div>
+
+        </div>
+
+
+        <div class="portfolio-item">
+
+          <img
+            src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=900&q=90"
+            alt="Detalhes de maquiagem"
+            loading="lazy"
+          >
+
+          <div class="portfolio-overlay">
+            <span>Soft glam</span>
+          </div>
+
+        </div>
+
+
+        <div class="portfolio-item">
+
+          <img
+            src="https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=1400&q=90"
+            alt="Produção sofisticada"
+            loading="lazy"
+          >
+
+          <div class="portfolio-overlay">
+            <span>Make para eventos</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- EXPERIÊNCIA -->
+
+  <section class="experience" id="experiencia">
+
+    <div class="container">
+
+      <div class="experience-head reveal">
+
+        <div class="section-label">
+          Muito além da maquiagem
+        </div>
+
+        <h2>
+          Um atendimento pensado
+          para você aproveitar o momento.
+        </h2>
+
+      </div>
+
+
+      <div class="experience-grid">
+
+        <article class="experience-card reveal">
+
+          <div class="experience-icon">
+            ♡
+          </div>
+
+          <h3>
+            Beleza personalizada
+          </h3>
+
+          <p>
+            Nada de maquiagem pronta. O formato dos olhos,
+            pele, traços e preferências são considerados para
+            criar um resultado que realmente combine com você.
+          </p>
+
+        </article>
+
+
+        <article class="experience-card reveal">
+
+          <div class="experience-icon">
+            ✦
+          </div>
+
+          <h3>
+            Acabamento impecável
+          </h3>
+
+          <p>
+            Técnicas profissionais, preparação cuidadosa da
+            pele e escolha adequada de produtos para deixar
+            a maquiagem bonita tanto de perto quanto nas fotos.
+          </p>
+
+        </article>
+
+
+        <article class="experience-card reveal">
+
+          <div class="experience-icon">
+            ♢
+          </div>
+
+          <h3>
+            Um momento seu
+          </h3>
+
+          <p>
+            Um ambiente tranquilo, organizado e acolhedor
+            para que a preparação também faça parte da
+            experiência do seu grande dia.
+          </p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SERVIÇOS -->
+
+  <section class="services" id="servicos">
+
+    <div class="container">
+
+      <div class="services-head reveal">
+
+        <div class="section-label">
+          Serviços
+        </div>
+
+        <h2>
+          Encontre a produção
+          perfeita para sua ocasião.
+        </h2>
+
+        <p>
+          Valores demonstrativos para apresentação da página.
+          O atendimento pode ser personalizado de acordo com
+          a necessidade de cada cliente.
+        </p>
+
+      </div>
+
+
+      <div class="service-list reveal">
+
+        <div class="service">
+
+          <span class="service-number">
+            01
+          </span>
+
+          <span class="service-name">
+            Maquiagem social
+          </span>
+
+          <span class="service-price">
+            R$ 180
+          </span>
+
+          <span class="service-arrow">
+            →
+          </span>
+
+        </div>
+
+
+        <div class="service">
+
+          <span class="service-number">
+            02
+          </span>
+
+          <span class="service-name">
+            Maquiagem para noiva
+          </span>
+
+          <span class="service-price">
+            R$ 380
+          </span>
+
+          <span class="service-arrow">
+            →
+          </span>
+
+        </div>
+
+
+        <div class="service">
+
+          <span class="service-number">
+            03
+          </span>
+
+          <span class="service-name">
+            Maquiagem para ensaio
+          </span>
+
+          <span class="service-price">
+            R$ 220
+          </span>
+
+          <span class="service-arrow">
+            →
+          </span>
+
+        </div>
+
+
+        <div class="service">
+
+          <span class="service-number">
+            04
+          </span>
+
+          <span class="service-name">
+            Produção especial
+          </span>
+
+          <span class="service-price">
+            R$ 250
+          </span>
+
+          <span class="service-arrow">
+            →
+          </span>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- DEPOIMENTOS -->
+
+  <section class="testimonials" id="depoimentos">
+
+    <div class="container">
+
+      <div class="testimonial-head reveal">
+
+        <div class="section-label">
+          Experiências reais
+        </div>
+
+        <h2>
+          Elas viveram.
+          Elas contam.
+        </h2>
+
+      </div>
+
+
+      <div
+        class="testimonial-slider reveal"
+        id="testimonialSlider"
+      >
+
+        <div
+          class="testimonial-track"
+          id="testimonialTrack"
+        >
+
+          <article class="testimonial">
+
+            <div class="quote-mark">
+              “
+            </div>
+
+            <div class="quote">
+              A maquiagem ficou exatamente como eu
+              imaginava. Me senti linda, mas ainda me
+              reconhecia completamente.
+            </div>
+
+            <div class="client">
+              Juliana · Noiva
+            </div>
+
+          </article>
+
+
+          <article class="testimonial">
+
+            <div class="quote-mark">
+              “
+            </div>
+
+            <div class="quote">
+              O atendimento foi tão tranquilo que a
+              preparação acabou sendo uma das partes
+              mais gostosas do meu dia.
+            </div>
+
+            <div class="client">
+              Camila · Casamento
+            </div>
+
+          </article>
+
+
+          <article class="testimonial">
+
+            <div class="quote-mark">
+              “
+            </div>
+
+            <div class="quote">
+              A pele ficou maravilhosa nas fotos e a
+              maquiagem continuou impecável durante
+              toda a festa.
+            </div>
+
+            <div class="client">
+              Beatriz · Evento
+            </div>
+
+          </article>
+
+        </div>
+
+      </div>
+
+
+      <div class="testimonial-navigation">
+
+        <button
+          class="testimonial-arrow"
+          id="prevTestimonial"
+          aria-label="Depoimento anterior"
+        >
+          ←
+        </button>
+
+
+        <div class="slider-controls">
+
+          <button
+            class="slider-dot active"
+            data-slide="0"
+            aria-label="Ver primeiro depoimento"
+          ></button>
+
+          <button
+            class="slider-dot"
+            data-slide="1"
+            aria-label="Ver segundo depoimento"
+          ></button>
+
+          <button
+            class="slider-dot"
+            data-slide="2"
+            aria-label="Ver terceiro depoimento"
+          ></button>
+
+        </div>
+
+
+        <button
+          class="testimonial-arrow"
+          id="nextTestimonial"
+          aria-label="Próximo depoimento"
+        >
+          →
+        </button>
+
+      </div>
+
+
+      <div class="testimonial-progress">
+
+        <div
+          class="testimonial-progress-bar"
+          id="testimonialProgress"
+        ></div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- SOBRE -->
+
+  <section class="about" id="sobre">
+
+    <div class="container about-grid reveal">
+
+      <div class="about-image">
+
+        <img
+          src="https://images.unsplash.com/photo-1583001809873-a128495da465?auto=format&fit=crop&w=1000&q=90"
+          alt="Marina Alves, maquiadora profissional"
+          loading="lazy"
+        >
+
+      </div>
+
+
+      <div class="about-content">
+
+        <div class="section-label">
+          Sobre mim
+        </div>
+
+        <h2>
+          Prazer,
+          <em>eu sou a Marina.</em>
+        </h2>
+
+        <p>
+          Trabalho com maquiagem profissional porque acredito
+          que beleza também tem a ver com confiança. Gosto de
+          criar produções elegantes, femininas e atemporais,
+          sem apagar a personalidade de cada mulher.
+        </p>
+
+        <p>
+          Ao longo dos últimos anos, transformei a maquiagem
+          em uma experiência que começa muito antes do pincel:
+          começa ouvindo, entendendo e criando junto com cada
+          cliente o resultado que ela deseja viver.
+        </p>
+
+
+        <div class="about-details">
+
+          <div class="about-detail">
+
+            <strong>6+</strong>
+
+            <span>Anos de experiência</span>
+
+          </div>
+
+
+          <div class="about-detail">
+
+            <strong>850+</strong>
+
+            <span>Produções</span>
+
+          </div>
+
+
+          <div class="about-detail">
+
+            <strong>98%</strong>
+
+            <span>Clientes satisfeitas</span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+
+  <!-- CTA -->
+
+  <section class="final">
+
+    <div class="container final-content reveal">
+
+      <div class="section-label">
+        Seu próximo momento começa aqui
+      </div>
+
+      <h2>
+        Vamos criar uma beleza
+        que seja realmente sua?
+      </h2>
+
+      <p>
+        Me conte a data, o horário e qual é a ocasião.
+        Vou verificar minha disponibilidade e conversar
+        com você sobre a produção ideal.
+      </p>
+
+      <a
+        href="https://wa.me/5500000000000?text=Olá%2C%20Marina!%20Gostaria%20de%20consultar%20sua%20disponibilidade."
+        class="button button-primary"
+      >
+        Consultar disponibilidade
+      </a>
+
+    </div>
+
+  </section>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <div class="container footer-grid">
+
+      <div class="footer-logo">
+        Marina Alves
+      </div>
+
+      <div class="footer-copy">
+        © 2026 Marina Alves Beauty · João Pessoa, PB
+      </div>
+
+      <div class="footer-social">
+
+        <a href="https://instagram.com/">
+          Instagram
+        </a>
+
+        <a href="https://wa.me/5500000000000">
+          WhatsApp
+        </a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- WHATSAPP -->
+
+  <a
+    href="https://wa.me/5500000000000?text=Olá%2C%20Marina!%20Gostaria%20de%20agendar%20uma%20maquiagem."
+    class="whatsapp"
+    aria-label="WhatsApp"
+  >
+
+    <svg viewBox="0 0 24 24">
+
+      <path d="M20.5 3.5A11.8 11.8 0 0012.1 0C5.5 0 .2 5.3.2 11.9c0 2.1.5 4.1 1.6 5.9L0 24l6.3-1.6a11.9 11.9 0 005.8 1.5h.1c6.5 0 11.8-5.3 11.8-11.9 0-3.2-1.2-6.2-3.5-8.5zM12.1 21.8h-.1a9.8 9.8 0 01-5-1.4l-.4-.2-3.7 1 1-3.7-.2-.4a9.8 9.8 0 01-1.5-5.2c0-5.4 4.4-9.8 9.9-9.8 2.6 0 5.1 1 7 2.9a9.8 9.8 0 012.9 7c0 5.4-4.4 9.8-9.9 9.8zm5.4-7.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.2-1.2-.5-2.3-1.5-.9-.8-1.5-1.7-1.7-2-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.6-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4z"/>
+
+    </svg>
+
+  </a>
+
+
+  <script>
+
+
+    /* HEADER */
+
+    const header = document.getElementById("header");
+
+    window.addEventListener("scroll", () => {
+
+      header.classList.toggle(
+        "scrolled",
+        window.scrollY > 50
+      );
+
+    });
+
+
+    /* MOBILE MENU */
+
+    const mobileToggle =
+      document.getElementById("mobileToggle");
+
+    const mobileMenu =
+      document.getElementById("mobileMenu");
+
+    mobileToggle.addEventListener("click", () => {
+
+      mobileMenu.classList.toggle("open");
+
+      document.body.classList.toggle("menu-open");
+
+      mobileToggle.textContent =
+        mobileMenu.classList.contains("open")
+          ? "×"
+          : "☰";
+
+    });
+
+
+    document
+      .querySelectorAll(".mobile-menu a")
+      .forEach(link => {
+
+        link.addEventListener("click", () => {
+
+          mobileMenu.classList.remove("open");
+
+          document.body.classList.remove("menu-open");
+
+          mobileToggle.textContent = "☰";
+
+        });
+
+      });
+
+
+    /* REVEAL */
+
+    const revealElements =
+      document.querySelectorAll(".reveal");
+
+    const revealObserver =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (entry.isIntersecting) {
+
+              entry.target.classList.add("visible");
+
+              revealObserver.unobserve(entry.target);
+
+            }
+
+          });
+
+        },
+        {
+          threshold: .12
+        }
+      );
+
+
+    revealElements.forEach(element => {
+
+      revealObserver.observe(element);
+
+    });
+
+
+    /* COUNTERS */
+
+    const counters =
+      document.querySelectorAll(".counter");
+
+    const counterObserver =
+      new IntersectionObserver(
+        entries => {
+
+          entries.forEach(entry => {
+
+            if (!entry.isIntersecting) return;
+
+            const counter = entry.target;
+
+            const target =
+              Number(counter.dataset.target);
+
+            const duration = 1300;
+
+            const start = performance.now();
+
+            function update(time) {
+
+              const progress =
+                Math.min(
+                  (time - start) / duration,
+                  1
+                );
+
+              const eased =
+                1 - Math.pow(1 - progress, 3);
+
+              const current =
+                Math.floor(target * eased);
+
+              counter.textContent =
+                current + (target > 100 ? "+" : "");
+
+              if (progress < 1) {
+
+                requestAnimationFrame(update);
+
+              } else {
+
+                counter.textContent =
+                  target + (target > 100 ? "+" : "");
+
+              }
+
+            }
+
+            requestAnimationFrame(update);
+
+            counterObserver.unobserve(counter);
+
+          });
+
+        },
+        {
+          threshold: .7
+        }
+      );
+
+
+    counters.forEach(counter => {
+
+      counterObserver.observe(counter);
+
+    });
+
+
+    /* ==================================================
+       DEPOIMENTOS
+       ================================================== */
+
+    const testimonialSlider =
+      document.getElementById("testimonialSlider");
+
+    const testimonialTrack =
+      document.getElementById("testimonialTrack");
+
+    const testimonialDots =
+      document.querySelectorAll(".slider-dot");
+
+    const prevButton =
+      document.getElementById("prevTestimonial");
+
+    const nextButton =
+      document.getElementById("nextTestimonial");
+
+    const progressBar =
+      document.getElementById("testimonialProgress");
+
+
+    let currentTestimonial = 0;
+
+    let autoplayTimer;
+
+    let progressTimer;
+
+    let isDragging = false;
+
+    let startX = 0;
+
+    let currentX = 0;
+
+    let dragDistance = 0;
+
+    const totalTestimonials =
+      testimonialDots.length;
+
+    const autoplayDuration = 5500;
+
+
+    function updateTestimonial(index, animate = true) {
+
+      if (index < 0) {
+        index = totalTestimonials - 1;
+      }
+
+      if (index >= totalTestimonials) {
+        index = 0;
+      }
+
+      currentTestimonial = index;
+
+
+      if (!animate) {
+        testimonialTrack.style.transition = "none";
+      } else {
+        testimonialTrack.style.transition =
+          "transform .75s cubic-bezier(.22,.61,.36,1)";
+      }
+
+
+      testimonialTrack.style.transform =
+        `translateX(-${currentTestimonial * 100}%)`;
+
+
+      testimonialDots.forEach(
+        (dot, dotIndex) => {
+
+          dot.classList.toggle(
+            "active",
+            dotIndex === currentTestimonial
+          );
+
+        }
+      );
+
+
+      restartProgress();
+
+    }
+
+
+    function nextTestimonial() {
+
+      updateTestimonial(
+        currentTestimonial + 1
+      );
+
+    }
+
+
+    function previousTestimonial() {
+
+      updateTestimonial(
+        currentTestimonial - 1
+      );
+
+    }
+
+
+    prevButton.addEventListener(
+      "click",
+      () => {
+
+        previousTestimonial();
+
+        restartAutoplay();
+
+      }
+    );
+
+
+    nextButton.addEventListener(
+      "click",
+      () => {
+
+        nextTestimonial();
+
+        restartAutoplay();
+
+      }
+    );
+
+
+    testimonialDots.forEach(dot => {
+
+      dot.addEventListener("click", () => {
+
+        updateTestimonial(
+          Number(dot.dataset.slide)
+        );
+
+        restartAutoplay();
+
+      });
+
+    });
+
+
+    /* AUTOPLAY */
+
+    function startAutoplay() {
+
+      clearInterval(autoplayTimer);
+
+      autoplayTimer =
+        setInterval(() => {
+
+          nextTestimonial();
+
+        }, autoplayDuration);
+
+    }
+
+
+    function restartAutoplay() {
+
+      clearInterval(autoplayTimer);
+
+      startAutoplay();
+
+    }
+
+
+    /* BARRA DE PROGRESSO */
+
+    function restartProgress() {
+
+      clearInterval(progressTimer);
+
+      progressBar.style.transition = "none";
+
+      progressBar.style.width = "0%";
+
+
+      requestAnimationFrame(() => {
+
+        requestAnimationFrame(() => {
+
+          progressBar.style.transition =
+            `width ${autoplayDuration}ms linear`;
+
+          progressBar.style.width = "100%";
+
+        });
+
+      });
+
+    }
+
+
+    /* PAUSA AO PASSAR O MOUSE */
+
+    testimonialSlider.addEventListener(
+      "mouseenter",
+      () => {
+
+        clearInterval(autoplayTimer);
+
+        clearInterval(progressTimer);
+
+        progressBar.style.transition = "none";
+
+      }
+    );
+
+
+    testimonialSlider.addEventListener(
+      "mouseleave",
+      () => {
+
+        startAutoplay();
+
+        restartProgress();
+
+      }
+    );
+
+
+    /* TOUCH / DRAG */
+
+    testimonialSlider.addEventListener(
+      "pointerdown",
+      event => {
+
+        isDragging = true;
+
+        startX = event.clientX;
+
+        currentX = startX;
+
+        dragDistance = 0;
+
+        testimonialTrack.style.transition = "none";
+
+        testimonialSlider.setPointerCapture(
+          event.pointerId
+        );
+
+        clearInterval(autoplayTimer);
+
+      }
+    );
+
+
+    testimonialSlider.addEventListener(
+      "pointermove",
+      event => {
+
+        if (!isDragging) return;
+
+        currentX = event.clientX;
+
+        dragDistance =
+          currentX - startX;
+
+
+        const percentage =
+          (dragDistance /
+            testimonialSlider.offsetWidth) *
+          100;
+
+
+        const basePosition =
+          -(currentTestimonial * 100);
+
+
+        testimonialTrack.style.transform =
+          `translateX(${basePosition + percentage}%)`;
+
+      }
+    );
+
+
+    function finishDrag() {
+
+      if (!isDragging) return;
+
+      isDragging = false;
+
+
+      const threshold = 55;
+
+
+      if (Math.abs(dragDistance) > threshold) {
+
+        if (dragDistance < 0) {
+
+          nextTestimonial();
+
+        } else {
+
+          previousTestimonial();
+
+        }
+
+      } else {
+
+        updateTestimonial(
+          currentTestimonial
+        );
+
+      }
+
+
+      restartAutoplay();
+
+    }
+
+
+    testimonialSlider.addEventListener(
+      "pointerup",
+      finishDrag
+    );
+
+
+    testimonialSlider.addEventListener(
+      "pointercancel",
+      finishDrag
+    );
+
+
+    testimonialSlider.addEventListener(
+      "pointerleave",
+      event => {
+
+        if (isDragging) {
+
+          try {
+
+            testimonialSlider.releasePointerCapture(
+              event.pointerId
+            );
+
+          } catch (error) {}
+
+        }
+
+      }
+    );
+
+
+    /* TECLADO */
+
+    document.addEventListener(
+      "keydown",
+      event => {
+
+        const section =
+          document.getElementById("depoimentos");
+
+        const rect =
+          section.getBoundingClientRect();
+
+        const visible =
+          rect.top < window.innerHeight &&
+          rect.bottom > 0;
+
+
+        if (!visible) return;
+
+
+        if (event.key === "ArrowLeft") {
+
+          previousTestimonial();
+
+          restartAutoplay();
+
+        }
+
+
+        if (event.key === "ArrowRight") {
+
+          nextTestimonial();
+
+          restartAutoplay();
+
+        }
+
+      }
+    );
+
+
+    /* INICIALIZAÇÃO */
+
+    updateTestimonial(
+      0,
+      false
+    );
+
+    startAutoplay();
+
+    restartProgress();
+
+
+  </script>
+
+</body>
+</html>
